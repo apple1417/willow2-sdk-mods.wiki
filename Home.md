@@ -8,3 +8,6 @@ To install any of the mods described in this wiki:
 5. Restart the game.
 
 By default you can assume that all mods are compatible with both BL2 and TPS. When this is not the case it will be explicitly stated.
+
+### Mods vs Libraries
+The sidebar is split into two sections, "Mods" and "Libraries". These are installed the exact same way as each other. The difference comes from their functionality: Libraries are tools for developers, which simplify the code in their own mods. Libraries do not provide any functionality without another mod using them. You only need to install a library if one of the other mods you're installing requires it.
