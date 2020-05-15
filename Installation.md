@@ -7,3 +7,4 @@ To install any of the mods described in this wiki:
 4. Open each of the zip files you downloaded, and extract the folder(s) inside them to the SDK Mods folder. Only move the whole folder, do not move files individually.
 5. Restart the game.
 
+By default you can assume that all mods are compatible with both BL2 and TPS. When this is not the case it will be explicitly stated.
