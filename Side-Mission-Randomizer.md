@@ -5,3 +5,4 @@ This mod will create other mods in the sdk mod menu for each seed you generate, 
 If you want to spoil yourself you can also generate a dump of the exact mission progression.
 
 [Download](https://github.com/apple1417/bl-sdk-mods/raw/master/SideMissionRandomizer/SideMissionRandomizer.zip)
+|:---:|
