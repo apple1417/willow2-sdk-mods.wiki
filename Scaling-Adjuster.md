@@ -7,4 +7,4 @@ Note that you may have to save quit for values to update.
 
 **Requirements**
 |:---:|
-[OptionsWrapper](https://github.com/apple1417/bl-sdk-mods/wiki/OptionsWrapper) <sub>([Direct](https://github.com/apple1417/bl-sdk-mods/raw/master/AAA_OptionsWrapper/OptionsWrapper.zip))</sub>
+[OptionsWrapper](https://github.com/apple1417/bl-sdk-mods/raw/master/AAA_OptionsWrapper/OptionsWrapper.zip) <sub>([Mod Page](https://github.com/apple1417/bl-sdk-mods/wiki/OptionsWrapper))</sub>
