@@ -11,4 +11,4 @@ Note that there are thousands of parts, so it's not impossible that the mod gets
 
 **Requirements**
 |:---:|
-[OptionsWrapper](https://github.com/apple1417/bl-sdk-mods/wiki/OptionsWrapper) <sub>([Direct](https://github.com/apple1417/bl-sdk-mods/raw/master/AAA_OptionsWrapper/OptionsWrapper.zip))</sub>
+[OptionsWrapper](https://github.com/apple1417/bl-sdk-mods/raw/master/AAA_OptionsWrapper/OptionsWrapper.zip) <sub>([Mod Page](https://github.com/apple1417/bl-sdk-mods/wiki/OptionsWrapper))</sub>
