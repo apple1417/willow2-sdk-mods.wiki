@@ -24,4 +24,4 @@ Once enabled, visit your keybinds menu to configure binds for all these. You can
 
 **Requirements**
 |:---:|
-[UserFeedback](https://github.com/apple1417/bl-sdk-mods/wiki/UserFeedback) <sub>([Direct](https://github.com/apple1417/bl-sdk-mods/raw/master/UserFeedback/UserFeedback.zip))</sub>
+[UserFeedback](https://github.com/apple1417/bl-sdk-mods/raw/master/UserFeedback/UserFeedback.zip) <sub>([Mod Page](https://github.com/apple1417/bl-sdk-mods/wiki/UserFeedback))</sub>
