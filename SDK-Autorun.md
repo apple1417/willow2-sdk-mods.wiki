@@ -7,5 +7,5 @@ Note that if you get stuck in a crash loop, you can disable this by deleting the
 
 **Requirements**
 |:---:|
-[AsyncUtil](https://github.com/apple1417/bl-sdk-mods/wiki/AsyncUtil) <sub>([Direct](https://github.com/apple1417/bl-sdk-mods/raw/master/AsyncUtil/AsyncUtil.zip))</sub>
-[UserFeedback](https://github.com/apple1417/bl-sdk-mods/wiki/UserFeedback) <sub>([Direct](https://github.com/apple1417/bl-sdk-mods/raw/master/UserFeedback/UserFeedback.zip))</sub>
+[AsyncUtil](https://github.com/apple1417/bl-sdk-mods/raw/master/AsyncUtil/AsyncUtil.zip) <sub>([Mod Page](https://github.com/apple1417/bl-sdk-mods/wiki/AsyncUtil))</sub>
+[UserFeedback](https://github.com/apple1417/bl-sdk-mods/raw/master/UserFeedback/UserFeedback.zip) <sub>([Mod Page](https://github.com/apple1417/bl-sdk-mods/wiki/UserFeedback))</sub>
