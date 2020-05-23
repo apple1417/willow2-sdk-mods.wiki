@@ -6,7 +6,6 @@
 - [Apple's Borderlands Cheats](Apple's-Borderlands-Cheats)    
 - [Borderlands Crowd Control](Borderlands-Crowd-Control)    
 - [Enemy Level Randomizer](Enemy-Level-Randomizer)    
-- [Fix Hotfixes](Fix-Hotfixes)    
 - [Hide Undiscovered Missions](Hide-Undiscovered-Missions)    
 - [Item Level Uncapper](Item-Level-Uncapper)    
 - [No Ads](No-Ads)    
