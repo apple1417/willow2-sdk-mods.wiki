@@ -1,8 +1,7 @@
 [Home](home)
 
 ### Mods
-- [Alt Use Vendors](Alt-Use-Vendors)    
-- [Always Offline](Always-Offline)    
+- [Alt Use Vendors](Alt-Use-Vendors)     
 - [Apple's Borderlands Cheats](Apple's-Borderlands-Cheats)    
 - [Borderlands Crowd Control](Borderlands-Crowd-Control)    
 - [Enemy Level Randomizer](Enemy-Level-Randomizer)    
