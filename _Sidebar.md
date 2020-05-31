@@ -1,4 +1,4 @@
-[Home](home)
+[Home / Installation Instructions](home)
 
 ### Mods
 - [Alt Use Vendors](Alt-Use-Vendors)     
