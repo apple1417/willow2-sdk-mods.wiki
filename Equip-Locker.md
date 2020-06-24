@@ -1,0 +1,10 @@
+Adds various options that prevent you from equipping certain types of items.
+
+Useful for allegiance or single rarity or weapon type runs.
+
+[Download](https://github.com/apple1417/bl-sdk-mods/raw/master/EquipLocker/EquipLocker.zip)
+|:---:|
+
+**Requirements**
+|:---:|
+[OptionsWrapper](https://github.com/apple1417/bl-sdk-mods/raw/master/AAA_OptionsWrapper/OptionsWrapper.zip) <sub>([Mod Page](OptionsWrapper))</sub>
