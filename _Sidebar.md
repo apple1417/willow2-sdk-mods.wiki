@@ -16,6 +16,7 @@
 - [Scaling Adjuster](Scaling-Adjuster)    
 - [SDK Autorun](SDK-Autorun)    
 - [Side Mission Randomizer](Side-Mission-Randomizer)    
+- [Spawn Multiplier](Spawn-Multiplier)  
 - [True Damage Logger](True-Damage-Logger)    
 
 ### Libraries
