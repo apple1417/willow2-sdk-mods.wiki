@@ -1,4 +1,4 @@
-Adds various options that prevent you from equipping certain types of items.
+Adds various options that prevent you from equipping certain types of items/weapons.
 
 Useful for allegiance or single rarity or weapon type runs.
 
