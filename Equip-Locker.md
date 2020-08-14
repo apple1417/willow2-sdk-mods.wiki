@@ -12,7 +12,3 @@ Currently includes options for:
 
 [Download](https://github.com/apple1417/bl-sdk-mods/raw/master/EquipLocker/EquipLocker.zip)
 |:---:|
-
-**Requirements**
-|:---:|
-[OptionsWrapper](https://github.com/apple1417/bl-sdk-mods/raw/master/AAA_OptionsWrapper/OptionsWrapper.zip) <sub>([Mod Page](OptionsWrapper))</sub>
