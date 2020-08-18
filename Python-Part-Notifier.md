@@ -8,7 +8,3 @@ Note that there are thousands of parts, so it's not impossible that the mod gets
 
 [Download](https://github.com/apple1417/bl-sdk-mods/raw/master/PythonPartNotifier/PythonPartNotifier.zip)
 |:---:|
-
-**Requirements**
-|:---:|
-[OptionsWrapper](https://github.com/apple1417/bl-sdk-mods/raw/master/AAA_OptionsWrapper/OptionsWrapper.zip) <sub>([Mod Page](https://github.com/apple1417/bl-sdk-mods/wiki/OptionsWrapper))</sub>
