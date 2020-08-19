@@ -20,6 +20,5 @@
 - [True Damage Logger](True-Damage-Logger)    
 
 ### Libraries
-- [AsyncUtil](AsyncUtil)    
-- [OptionsWrapper](OptionsWrapper)    
+- [AsyncUtil](AsyncUtil)     
 - [UserFeedback](UserFeedback)    
