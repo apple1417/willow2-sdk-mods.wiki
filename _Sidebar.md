@@ -9,7 +9,7 @@
 - [Hide Undiscovered Missions](Hide-Undiscovered-Missions)    
 - [Item Level Uncapper](Item-Level-Uncapper)    
 - [No Ads](No-Ads)    
-- [No Offline Warning](No-Offline-Warning)    
+- [Offline Helpers](Offline-Helpers)    
 - [Onezerker](Onezerker)    
 - [Python Part Notifier](Python-Part-Notifier)    
 - [Rounds Per Minute](Rounds-Per-Minute)    
