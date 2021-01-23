@@ -13,6 +13,7 @@
 - [Onezerker](Onezerker)    
 - [Python Part Notifier](Python-Part-Notifier)    
 - [Rounds Per Minute](Rounds-Per-Minute)    
+- [Sanity Saver](Sanity-Saver)    
 - [Scaling Adjuster](Scaling-Adjuster)    
 - [SDK Autorun](SDK-Autorun)    
 - [Side Mission Randomizer](Side-Mission-Randomizer)    
