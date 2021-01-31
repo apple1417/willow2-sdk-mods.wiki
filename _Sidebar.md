@@ -4,7 +4,6 @@
 - [Alt Use Vendors](Alt-Use-Vendors)     
 - [Apple's Borderlands Cheats](Apple's-Borderlands-Cheats)    
 - [Borderlands Crowd Control](Borderlands-Crowd-Control)    
-- [Command Extensions](Command-Extensions)    
 - [Enemy Level Randomizer](Enemy-Level-Randomizer)    
 - [Equip Locker](Equip-Locker)    
 - [Hide Undiscovered Missions](Hide-Undiscovered-Missions)    
